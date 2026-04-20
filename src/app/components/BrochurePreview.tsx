@@ -35,14 +35,14 @@ export function BrochurePreview() {
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4">
-              <button className="inline-flex items-center justify-center gap-2 bg-[#D4AF37] text-[#0A1E3E] px-8 py-4 rounded-lg hover:bg-[#E5C158] transition-all shadow-lg hover:shadow-xl">
+              <a href="/ITLOS_BROCHURE_DRAFT_179.pdf" download="ITLOS_Brochure_Slyvia_Adusu.pdf" className="inline-flex items-center justify-center gap-2 bg-[#D4AF37] text-[#0A1E3E] px-8 py-4 rounded-lg hover:bg-[#E5C158] transition-all shadow-lg hover:shadow-xl">
                 <Download className="w-5 h-5" />
                 Download Full Brochure
-              </button>
-              <button className="inline-flex items-center justify-center gap-2 bg-white/10 text-white px-8 py-4 rounded-lg hover:bg-white/20 transition-all border border-white/30">
+              </a>
+              <a href="/ITLOS_BROCHURE_DRAFT_179.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-white/10 text-white px-8 py-4 rounded-lg hover:bg-white/20 transition-all border border-white/30">
                 <Eye className="w-5 h-5" />
                 Preview Online
-              </button>
+              </a>
             </div>
           </div>
 
